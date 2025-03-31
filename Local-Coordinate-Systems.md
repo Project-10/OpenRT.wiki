@@ -18,7 +18,7 @@ It is used in in texturing `getTextureCoords()`
 ## CSolidDisc
 in the constructor, we define:
 
-`const Vec3f axis1 = (normal.dot(Vec3f(1, 0, 0)) < 0.9f) ? normalize(normal.cross(Vec3f(1, 0, 0))) : normalize(normal.cross(Vec3f(0, 1, 0)));		`
+`const Vec3f axis1 = (normal.dot(Vec3f(1, 0, 0)) < 0.9f) ? normalize(normal.cross(Vec3f(1, 0, 0))) : normalize(normal.cross(Vec3f(0, 1, 0)));`\
 `const Vec3f axis2 = normalize(normal.cross(axis1));`
 
 They are used to calculate the points lying on the circumference
