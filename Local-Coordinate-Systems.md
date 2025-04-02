@@ -39,4 +39,4 @@ In the BRDF function, we create an LCS at the shading point to transform light i
 `	t[0], t[1], t[2],`\
 `	s[0], s[1], s[2],`\
 `	n[0], n[1], n[2]`\
-`);`\
+`);`
